@@ -1,0 +1,7 @@
+package com.rx.schedulers;
+
+public interface Scheduler {
+
+    void execute(Runnable task);
+}
+
